@@ -2,6 +2,10 @@
 title: Familia de productos Aspose.PUB
 additionalTitle: Referencias de la API de Aspose
 type: docs
+layout: family
+family: pub
+family_translated: [net, java]
+family_english: ["net/aspose.pub/packagedocumentitem", "net/aspose.pub/packagefileitem", "net/aspose.pub/packagestreamitem"]
 weight: 10
 description: "Referencia de API para que los desarrolladores manipulen y procesen archivos de Word, Excel, PowerPoint, Visio, PDF, CAD y varias otras categorías en aplicaciones web, de escritorio o móviles usando Aspose.PUB."
 url: /es/

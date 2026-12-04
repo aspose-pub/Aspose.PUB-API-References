@@ -2,6 +2,9 @@
 title: عائلة منتجات Aspose.PUB
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: pub
+family_translated: [net, java]
 weight: 10
 description: "مرجع API للمطورين لمعالجة ومعالجة الملفات من Word و Excel و PowerPoint و Visio و PDF و CAD والعديد من الفئات الأخرى في تطبيقات الويب أو سطح المكتب أو الأجهزة المحمولة باستخدام Aspose.PUB."
 url: /ar/

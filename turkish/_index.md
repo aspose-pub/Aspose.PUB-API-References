@@ -2,6 +2,9 @@
 title: Aspose.PUB Ürün ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: pub
+family_translated: [net, java]
 weight: 10
 description: "Geliştiricilerin Aspose.PUB kullanarak Web, Masaüstü veya Mobil uygulamalarda Word, Excel, PowerPoint, Visio, PDF, CAD ve diğer birçok kategorideki Dosyaları işlemesi ve işlemesi için API Referansı."
 url: /tr/
