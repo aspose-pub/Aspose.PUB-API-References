@@ -2,6 +2,9 @@
 title: Aspose.PUB Produktfamilj
 additionalTitle: Aspose API-referenser
 type: docs
+layout: family
+family: pub
+family_translated: [net, java]
 weight: 10
 description: "API-referens för utvecklarna att manipulera och bearbeta filer från Word, Excel, PowerPoint, Visio, PDF, CAD och flera andra kategorier i webb-, skrivbords- eller mobilappar med Aspose.PUB."
 url: /sv/
